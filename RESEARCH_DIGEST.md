@@ -10654,3 +10654,42 @@
 **Abstract:** Digital Spatial Profiling (DSP) enables spatially resolved transcriptomic analysis of specific cell populations within their native tissue context. However, application of DSP to formalin-fixed paraffin-embedded (FFPE) bone marrow (BM) remains challenging due to strong tissue autofluorescence caused by fixation and decalcification procedures, limiting reliable morphology-based analysis and downstream data generation. Here, we describe an optimized and reproducible workflow that enables robust GeoMx® DSP analysis of FFPE BM samples. The method addresses a major technical limitation in spatial transcriptomics of hematological tissues by improving signal quality while maintaining compatibility with transcriptomic profiling. The main methodological advances are: • A robust strategy to reduce autofluorescence-related interference in FFPE bone marrow spatial profiling. • An optimized workflow enabling reliable identification and analysis of distinct cellular compartments within complex BM tissue. • A transferable approach supporting high-quality spatial transcriptomic analysis of challenging FFPE samples. The method was validated using FFPE BM samples from patients with acute myeloid leukemia, acute lymphoblastic leukemia, and multiple myeloma, demonstrating reliable analysis of leukemic blasts, T cells, and macrophages. This protocol provides a practical framework for laboratories applying DSP to autofluorescent FFPE tissues and facilitates investigation of spatial cellular organization as well as interactions of the tumor microenvironment with malignant cells.
 
 ---
+
+## PubMed Update: 2026-11-29 16:46:33
+
+### AI Driven Drug Discovery and Pharmaceutical Development: A Critical Review of Regulatory Validation, GMP Translation, and Industrial Pharmacy Readiness.
+**PMID:** [43106733](https://pubmed.ncbi.nlm.nih.gov/43106733/)
+
+**Abstract:** Artificial intelligence is now embedded across drug discovery and pharmaceutical development, but its movement into regulated industrial pharmacy remains uneven. This critical narrative review examines how artificial intelligence approaches can support target identification, hit discovery, property prediction, formulation engineering, manufacturing control, analytical development, and quality systems, while resolving the validation barriers that restrict routine adoption.
+
+---
+### An integrated QSAR-XAI, cheminformatics, and molecular simulation framework for predicting molecular determinants of Cathepsin B inhibitors.
+**PMID:** [43106269](https://pubmed.ncbi.nlm.nih.gov/43106269/)
+
+**Abstract:** Cathepsin B (CTSB) is a lysosomal cysteine protease implicated in cancer progression, neurodegenerative disorders, inflammatory diseases, and tissue remodeling, making it an attractive therapeutic target. In this study, an integrated QSAR-XAI (explainable artificial intelligence) model was developed to characterize CTSB inhibitory activity and identify structurally relevant features. Physicochemical analysis showed significant differences between active and inactive compounds in MW, LogP, HBD count, rotatable bonds, and topological polar surface area, whereas HBA count was not significantly different. A dataset of 735 compounds, represented using PubChem descriptors, was modeled using multiple machine learning algorithms. Principal component analysis indicated a multidimensional chemical space, with the first two components explaining 81% of the total variance. The test compounds were within the predefined applicability domain. Among classification models, RF showed strongest cross-validated performance, achieving a test balanced accuracy of 0.767, MCC of 0.542, AUROC of 0.822, and PRAUC of 0.811. SHAP analysis identified ring-containing, nitrogen, oxygen, carbonyl, and nitrile associated PubChem fingerprint features as important contributors, with their effects dependent on structural context rather than individual motifs alone. Docking showed complementary binding modes involving the catalytic and substrate recognition regions, particularly around Cys29, His111, Val176, Leu181, Met196, and Trp221. During 200 ns MD simulations, the complexes maintained stable global protein conformations and persistent ligand orientations. MM/PBSA calculations yielded favorable estimated binding energies for the tested compounds. Collectively, these results support a multifactorial model in which CTSB inhibitory activity is associated with the combined effects of scaffold architecture, hydrophobic/aromatic surface, molecular flexibility, and heteroatom-containing groups. The framework provides a chemically interpretable basis for prioritizing CTSB inhibitor candidates.
+
+---
+### Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.
+**PMID:** [43106262](https://pubmed.ncbi.nlm.nih.gov/43106262/)
+
+**Abstract:** Proteins are fundamental biomolecules governing nearly all biological processes, including catalysis, signaling, transport, and immune responses. Traditional protein research methodologies, although powerful, are often labor-intensive, time-consuming, and expensive. The emergence of Artificial Intelligence (AI) and Machine Learning (ML) has substantially expanded the computational approaches available for protein research by enabling rapid prediction, analysis, and engineering of protein structures and functions. Advanced computational models now facilitate protein folding prediction, functional annotation, interaction mapping, biomarker discovery, and therapeutic protein design with unprecedented accuracy. Landmark developments such as AlphaFold have demonstrated the transformative potential of deep learning in structural biology. AI-driven approaches are increasingly integrated into drug discovery pipelines, precision medicine, synthetic biology, and proteomics. This narrative review explores the principles, methodologies, applications, advantages, challenges, and future perspectives of AI and ML in protein research, emphasising their role in accelerating biomedical innovation and next-generation therapeutic development.
+
+---
+### <i>In silico</i> prediction of vaccine and diagnostic epitopes in <i>Bartonella henselae</i> MopA, VceA, and LemA proteins.
+**PMID:** [43106849](https://pubmed.ncbi.nlm.nih.gov/43106849/)
+
+**Abstract:** <i>Bartonella henselae</i> represents a significant zoonotic threat for humans and has diagnostic challenges. In addition, any commercial vaccine isn't currently available.
+
+---
+### <i>In silico</i> prediction of vaccine and diagnostic epitopes in <i>Bartonella henselae</i> MopA, VceA, and LemA proteins.
+**PMID:** [43106849](https://pubmed.ncbi.nlm.nih.gov/43106849/)
+
+**Abstract:** <i>Bartonella henselae</i> represents a significant zoonotic threat for humans and has diagnostic challenges. In addition, any commercial vaccine isn't currently available.
+
+---
+### <i>PIN-FORMED</i> (<i>PIN</i>) gene family in cultivated strawberry (<i>Fragaria x ananassa</i>): Genome-wide characterization and expression profiling under different abiotic stresses and hormonal treatments.
+**PMID:** [43107038](https://pubmed.ncbi.nlm.nih.gov/43107038/)
+
+**Abstract:** The <i>PIN-FORMED (PIN)</i> gene family encodes auxin-efflux carriers that plays a central role in directional auxin gradients in plants. Cultivated strawberry (<i>Fragaria x ananassa</i>) is a commercially important fruit crop valued for its nutritional quality and high consumer demand. However, there is no comprehensive analysis of the <i>PIN</i> gene family in cultivated strawberry. This study identified thirty <i>FaPIN</i> genes. The phylogenetic analysis classified them into five distinct groups. Identifying potential CREs in their promoter region has unveiled their involvement in cellular-development, hormonal-regulation, and stress control. RT-qPCR profiling demonstrated differential expression of ten selected <i>FaPIN</i> genes under various abiotic stresses. <i>FaPIN3, 4, 18</i> showed significant upregulation under drought; <i>FaPIN4, 25</i> under salt, and <i>FaPIN16</i> under heat stress. In addition, hormonal treatments revealed distinct tissue-specific expression patterns, with significant upregulation in roots. Collectively, these results indicate that <i>FaPIN</i> genes may have potential roles in stress responses and hormone-regulated development in cultivated strawberry.
+
+---
