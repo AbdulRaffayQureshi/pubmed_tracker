@@ -11512,3 +11512,42 @@
 **Abstract:** Invasive lobular carcinoma (ILC) exhibits distinctive biological and clinical features, yet its molecular landscape remains incompletely characterized in Chinese patients. To characterize molecular heterogeneity and guide subtype-associated therapeutic investigation, we establish the Fudan University Shanghai Cancer Center ILC (FUSCC-ILC) cohort (n = 308) and integrate genomic and transcriptomic profiles from 210 tumors using similarity network fusion (SNF). This approach captures complementary signals from somatic copy-number alterations and mRNA expression profiles. Clustering identifies four molecular subtypes within the FUSCC-ILC cohort: immune-infiltrated, mesenchymal-remodeling, proliferation-driven, and neuroendocrine-like. These subtypes display distinct genomic and transcriptomic features, including frequent CDH1 alterations in the mesenchymal-remodeling subtype and ARID1A alterations with a neuroendocrine-associated transcriptional program in the neuroendocrine-like subtype. The neuroendocrine-like subtype is associated with significantly worse progression-free survival. Transcriptome-based drug-response modeling nominates EZH2 inhibitors for the neuroendocrine-like subtype, and CDK4/6 or EMT/TGF-β pathway inhibitors for further evaluation in other subtypes. These predicted sensitivity patterns provide hypotheses for therapeutic investigation. Overall, this study provides an integrated multi-omics resource from a Chinese ILC cohort and a discovery-stage molecular classification framework to guide future investigations into subtype-associated biology and therapeutic strategies.
 
 ---
+
+## PubMed Update: 2026-12-16 01:59:08
+
+### Multi-target virtual screening and <i>in vitro</i> assessment of a dual GPR40 agonist/DPP-4 inhibitor lead for anti-T2DM drug discovery.
+**PMID:** [43190228](https://pubmed.ncbi.nlm.nih.gov/43190228/)
+
+**Abstract:** Type 2 diabetes mellitus (T2DM) involves multi-pathway dysregulation, and single-target agents often fail to achieve durable glycemic control. GPR40 agonists and DPP-4 inhibitors both elevate endogenous GLP-1 to promote insulin secretion, with complementary effects in combination. Herein, a multi-stage computational pipeline (pharmacophore modeling, docking, MD simulation, ADME prediction, and MM-PBSA) was applied to screen a million-compound commercial library for dual GPR40/DPP-4 agents. Twenty dual-target candidates were identified, of which 16 were selected for <i>in vitro</i> validation. GDNM-18 was identified as a dual-target hit (DPP-4 IC<sub>50</sub> = 13.10 ± 1.52 μM; GPR40 EC<sub>50</sub> = 0.53 ± 0.16 μM) with high subtype selectivity (DPP-8/9 inhibition <10% at 100 μM) and no significant cytotoxicity towards HEK-293T or MIN6 cells at 10-100 μM. In a palmitic acid-induced MIN6 insulin resistance model, GDNM-18 restored insulin secretion (21.61 ± 2.98 pg mL<sup>-1</sup>), achieving higher insulin secretion levels than both TAK-875 and alogliptin under the assay conditions. This study establishes a structure-based dual-target screening platform and identifies GDNM-18 as an optimizable dual-target lead for anti-T2DM drug development.
+
+---
+### Pgfs++: molecular property improvement under synthesis and diversity constraints.
+**PMID:** [43188250](https://pubmed.ncbi.nlm.nih.gov/43188250/)
+
+**Abstract:** Improving molecular properties, such as drug-likeness or binding affinity, is a recurring task in early-stage drug discovery. However, molecules optimized in an unconstrained chemical space have limited practical value if they cannot be synthesized. Policy Gradient for Forward Synthesis (PGFS) is a synthesis-aware reinforcement learning (RL) method for molecular improvement, but its use of reactant embedding prediction makes reactant selection indirect, which, as we show, limits learning effectiveness. We first develop PGFS+, in which reaction templates and second reactants are represented by trainable embedding lookup tables. Combined with a more effective scoring function and RL algorithm, PGFS+ significantly improves the desired property. However, it exposes a reward-hacking failure mode: a powerful reactant search can map diverse input molecules to the same high-reward "magnet molecule", improving the reward while collapsing the output diversity. We therefore introduce PGFS++, a synthesis-aware reinforcement learning framework for input-specific molecular improvement. Given an input molecule, PGFS++ treats it as the start of a forward-synthesis trajectory, applies learned reaction templates with compatible in-stock building blocks, and produces a molecule with improved target properties, an explicit synthesis route, and structural similarity to the input. Experiments on molecular improvement tasks show that PGFS++ improves target properties while preserving high output diversity.
+
+---
+### Artificial Intelligence in Drug Discovery and Virtual Screening: A Critical Review of the Evolution from Classical Computer-Aided Drug Design to Deep Learning.
+**PMID:** [43190142](https://pubmed.ncbi.nlm.nih.gov/43190142/)
+
+**Abstract:** Artificial intelligence (AI) has become central to drug discovery, with publications, regulatory guidance, investment, and clinical validation accelerating sharply since 2020.
+
+---
+### Identification of IFI16 as a candidate shared gene in Alzheimer's disease and diabetic kidney disease.
+**PMID:** [43190882](https://pubmed.ncbi.nlm.nih.gov/43190882/)
+
+**Abstract:** Alzheimer's disease (AD) and diabetic kidney disease (DKD) are increasingly recognized to share common pathological mechanisms, yet their genetic links remain poorly understood. This study aimed to identify candidate genes associated with both disorders and characterize their potential biological relevance.
+
+---
+### Comprehensive analysis of cell death signatures in idiopathic pulmonary fibrosis.
+**PMID:** [43189487](https://pubmed.ncbi.nlm.nih.gov/43189487/)
+
+**Abstract:** Idiopathic pulmonary fibrosis (IPF) is a progressive interstitial lung disease with high mortality, for which lung transplantation remains the only effective treatment. Clarifying its biological etiology and identifying novel diagnostic and prognostic indicators are therefore of paramount importance.
+
+---
+### CRISPR interference based screening identifies a prophage-associated tRNA(Met) cytidine acetate ligase homologue that negatively regulates growth in <i>Bacillus thuringiensis</i>.
+**PMID:** [43191536](https://pubmed.ncbi.nlm.nih.gov/43191536/)
+
+**Abstract:** Prophages are widespread in bacterial genomes and are increasingly recognized as key modulators of host physiology and metabolism. However, their roles in shaping bacterial growth dynamics remain poorly understood. <i>Bacillus thuringiensis</i> (Bt) is an important entomopathogenic bacterium widely used in biopesticide production. Although Bt genomes harbour numerous prophage elements, whether prophage-associated genes regulate bacterial growth remains unclear. Here, transcriptomic analysis revealed that 84 prophage-associated genes are actively transcribed during Bt growth, suggesting their potential functional relevance. To systematically assess their roles, we constructed CRISPR interference knockdown strains targeting 80 transcriptionally active prophage-associated genes. Growth profiling identified seven genes that significantly affect bacterial growth, including three whose repression enhanced growth and four whose repression impaired growth. Among these, <i>YBT1518-21795</i>, encoding a putative tRNA (Met) cytidine acetate ligase (TmcAL) homologue, showed the strongest effect on bacterial growth. Genetic deletion of <i>tmcAL</i> markedly increased growth rate and the proportion of sporulating cells under the conditions examined. These findings indicate that YBT1518-21795 acts as a negative regulator of Bt growth and may influence sporulation dynamics. Notably, homologues of <i>YBT1518-21795</i> are widely distributed among Bt strains. Together, our findings uncover a previously unrecognized function of prophage-associated genes in modulating bacterial growth and identify a widely distributed TmcAL homologues involved in modulating Bt physiology.
+
+---
