@@ -11656,3 +11656,36 @@
 **Abstract:** Despite therapeutic advances, multiple myeloma (MM) remains an incurable malignancy driven by immune evasion. One mechanism is the expression of the "don't eat me" signal CD47. Although CD47 checkpoint blockade represents a promising therapeutic strategy, Fc-mediated effector functions of conventional antibodies may contribute to inflammatory responses and toxicity. Dexamethasone (dex) remains a cornerstone of MM combination therapy despite its considerable toxicity. Here, we investigated whether liposomal delivery of dexamethasone (lipodex) improves its biodistribution and therapeutic profile while modulating macrophage - myeloma interactions, identifying a therapeutically exploitable vulnerability to Fc-silent CD47 checkpoint inhibition. To study therapeutic responses within a microenvironment supporting stem cell-like MM cells, we established a stromal cell-supported MM xenograft model, enabling bone marrow (BM) engraftment and expansion of stem cell-like MM cells. Biodistribution studies using Cy7-labeled lipodex showed substantial BM accumulation, while liposomal delivery reduced vascular toxicity. Dex upregulated the pro-phagocytic calreticulin (CALR) "eat me" signal while maintaining high CD47 expression and thus preserving anti-phagocytic signaling. Expression profiling showed that lipodex reprogrammed macrophages toward an immunosuppressive phenotype and spared stem cell-like MM cells in vivo. Finally, combining lipodex with Fc-silent CD47 checkpoint blockade restored macrophage-mediated phagocytosis and effectively targeted stem-like MM cells, thereby overcoming dex-induced immunosuppression and enhancing tumor clearance.
 
 ---
+
+## PubMed Update: 2026-12-17 12:32:08
+
+### Systematic Review of Artificial Intelligence and Machine Learning in Network Pharmacology and Natural Products Drug Discovery Technologies.
+**PMID:** [43200519](https://pubmed.ncbi.nlm.nih.gov/43200519/)
+
+**Abstract:** Artificial Intelligence (AI), Machine Learning (ML), and network pharmacology are coming together to create a new way to look at drug discovery for natural products-with technology providing a way to model the entire biological network or system for analysis, prediction of how many drugs will interact with each other, and the implementation of drug discovery can be completed in a much shorter time frame. AI has had a big influence on how natural products and drug development happen.
+
+---
+### Systematic Review of Artificial Intelligence and Machine Learning in Network Pharmacology and Natural Products Drug Discovery Technologies.
+**PMID:** [43200519](https://pubmed.ncbi.nlm.nih.gov/43200519/)
+
+**Abstract:** Artificial Intelligence (AI), Machine Learning (ML), and network pharmacology are coming together to create a new way to look at drug discovery for natural products-with technology providing a way to model the entire biological network or system for analysis, prediction of how many drugs will interact with each other, and the implementation of drug discovery can be completed in a much shorter time frame. AI has had a big influence on how natural products and drug development happen.
+
+---
+### Systematic Review of Artificial Intelligence and Machine Learning in Network Pharmacology and Natural Products Drug Discovery Technologies.
+**PMID:** [43200519](https://pubmed.ncbi.nlm.nih.gov/43200519/)
+
+**Abstract:** Artificial Intelligence (AI), Machine Learning (ML), and network pharmacology are coming together to create a new way to look at drug discovery for natural products-with technology providing a way to model the entire biological network or system for analysis, prediction of how many drugs will interact with each other, and the implementation of drug discovery can be completed in a much shorter time frame. AI has had a big influence on how natural products and drug development happen.
+
+---
+### Synthesis, in vitro α-amylase and α-glucosidase inhibition, molecular docking, dynamics simulations, DFT and ADMET analysis of thiazole Schiff bases bearing 5-methylthiophene carbaldehyde.
+**PMID:** [43200772](https://pubmed.ncbi.nlm.nih.gov/43200772/)
+
+**Abstract:** A series of thiazole-based Schiff bases bearing a 5-methylthiophene moiety (<b>2a-m</b>) were synthesized and evaluated for their in vitro α-amylase and α-glucosidase inhibitory activities. Compound <b>2a</b> emerged as the most potent dual inhibitor, with IC<sub>50</sub> values of 9.98 ± 0.19 µM (α-amylase) and 7.33 ± 0.28 µM (α-glucosidase), corresponding to 1.67-fold and 2.27-fold greater potency than acarbose, respectively. Enzyme kinetics using Lineweaver-Burk analysis confirmed that <b>2a</b> acts as a competitive inhibitor against both enzymes, with <i>K</i><sub>i</sub> values of 0.09084 µM (α-amylase) and 0.09377 µM (α-glucosidase). Structure-activity relationship (SAR) analysis revealed that extended conjugation (biphenyl, <b>2a</b>) and electron-donating substituents (<b>2d</b> and <b>2g</b>) enhance inhibitory potency. Molecular docking predicted that <b>2a</b> forms stable π-π stacking interactions with Phe525 and hydrogen bonds with Arg600 and Asp282 within the α-glucosidase active site, consistent with its low IC<sub>50</sub> value. DFT calculations supported that the electron-rich, conjugated surface of <b>2a</b> facilitates these interactions. In silico ADMET profiling predicted favourable drug-likeness and high gastrointestinal absorption, though predicted CYP inhibition and P-glycoprotein substrate status highlight liabilities requiring experimental validation. Normal Mode Analysis supported the stability of the <b>2a</b>-enzyme complexes. Compound <b>2a</b> represents a promising lead for further development as a peripherally acting α-glucosidase/α-amylase inhibitor.
+
+---
+### Epigenome-wide association study in Asian cohort identifies novel DNA methylation markers for carotid intima-media thickness.
+**PMID:** [43200097](https://pubmed.ncbi.nlm.nih.gov/43200097/)
+
+**Abstract:** Carotid-intima media-thickness (cIMT) predicts cardiovascular events and informs mechanistic research on cardiovascular diseases. However, cardiovascular disease research remains Eurocentric despite etiological differences across ancestries. Incorporating Asian populations, who face substantial cardiovascular disease burden with distinct etiological profiles, can enhance our understanding of cIMT biology and subclinical processes linked to CVD. This study aims to elucidate methylation-based mechanisms of cIMT by integrating DNA methylation profiling integrated with multi-omics data and Asian-tailored cIMT thresholds.
+
+---
