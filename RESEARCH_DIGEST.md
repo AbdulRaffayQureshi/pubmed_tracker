@@ -11830,3 +11830,36 @@
 **Abstract:** Many sensory systems use allelic exclusion to maximize diversity. We proposed that allele choice is predetermined by replication timing, with the early-replicating allele preferentially chosen. In this model, asynchronous replication timing (ASRT) domains are established early in development, with either the maternal or paternal allele replicating early, and a switching mechanism each cell cycle converts maternal early to paternal early and vice versa, generating two fixed cell types. Using pair-wise ASRT-fluorescence in situ hybridization, we show that each locus is fixed in either a parallel or antiparallel orientation, and uniparental chromosomes demonstrate that this process is allele autonomous. Transgenic mice selecting one immunoglobulin κ allele show that other parallel, but not antiparallel, loci share expression and accessible chromatin from the same parental allele. Last, single-cell ATAC sequencing and Hi-C reveal two enantiomorphic cell populations with mirror-image ASRT patterns. Together, these findings establish that allelic choice is set early in development by autonomous, heritable marks, defining a new organizational principle.
 
 ---
+
+## PubMed Update: 2026-12-19 11:36:49
+
+### Abstract Supplement: Drug Development.
+**PMID:** [43213073](https://pubmed.ncbi.nlm.nih.gov/43213073/)
+
+**Abstract:** Alzheimer's disease (AD) is a multifactorial neurodegenerative disorder characterized by progressive cognitive decline, cholinergic dysfunction, oxidative stress, and neuroinflammation. Currently approved therapies provide only symptomatic relief, underscoring the need for cost-effective strategies capable of accelerating therapeutic discovery. Computer-assisted drug repurposing offers a promising approach by identifying novel indications for FDA-approved drugs with known safety profiles.
+
+---
+### Navigating ultra-large chemical space: Multi-dimensional evaluation and classification of methods.
+**PMID:** [43211374](https://pubmed.ncbi.nlm.nih.gov/43211374/)
+
+**Abstract:** The rapid expansion of accessible chemical space has created new opportunities for structure-based drug discovery while making exhaustive evaluation increasingly impractical at ultra-large scale. A growing range of computational strategies has therefore been developed to reduce the number, cost, or resolution of molecular evaluations required during screening. In this review, we organize these approaches into nine non-exclusive functional layers according to the principal screening decision they perform rather than primarily by their underlying algorithmic technology. At a higher level, these functions address five recurring problems: how front-end search and primary prioritization can remain tractable at ultra-large scale, how structural and physical evaluation can be refined once the candidate space has been narrowed, which compounds justify continued downstream investment, how selected workloads can be executed efficiently, and when lower-cost predictions are sufficiently reliable to support a decision. We further compare representative methods across screening scale, computational fidelity, and published evidence depth, which are treated as complementary evaluation dimensions. Across the field, scalability is achieved through distinct mechanisms, including selective navigation of chemical space, reduction of expensive docking, lower-cost primary evaluation, selective escalation of physical fidelity, and large-scale execution. These observations suggest that contemporary ultra-large virtual screening is increasingly characterized by selective and hierarchical use of information rather than uniform evaluation of every candidate at the same computational resolution. Future progress will depend not only on accessing larger chemical spaces, but also on improving the reliability, evidential support, and downstream value of the decisions.
+
+---
+### Navigating ultra-large chemical space: Multi-dimensional evaluation and classification of methods.
+**PMID:** [43211374](https://pubmed.ncbi.nlm.nih.gov/43211374/)
+
+**Abstract:** The rapid expansion of accessible chemical space has created new opportunities for structure-based drug discovery while making exhaustive evaluation increasingly impractical at ultra-large scale. A growing range of computational strategies has therefore been developed to reduce the number, cost, or resolution of molecular evaluations required during screening. In this review, we organize these approaches into nine non-exclusive functional layers according to the principal screening decision they perform rather than primarily by their underlying algorithmic technology. At a higher level, these functions address five recurring problems: how front-end search and primary prioritization can remain tractable at ultra-large scale, how structural and physical evaluation can be refined once the candidate space has been narrowed, which compounds justify continued downstream investment, how selected workloads can be executed efficiently, and when lower-cost predictions are sufficiently reliable to support a decision. We further compare representative methods across screening scale, computational fidelity, and published evidence depth, which are treated as complementary evaluation dimensions. Across the field, scalability is achieved through distinct mechanisms, including selective navigation of chemical space, reduction of expensive docking, lower-cost primary evaluation, selective escalation of physical fidelity, and large-scale execution. These observations suggest that contemporary ultra-large virtual screening is increasingly characterized by selective and hierarchical use of information rather than uniform evaluation of every candidate at the same computational resolution. Future progress will depend not only on accessing larger chemical spaces, but also on improving the reliability, evidential support, and downstream value of the decisions.
+
+---
+### Betaine, a beneficial exercise mimetic, protects against ischaemic/reperfusion-induced cardiac arrhythmia in diabetic rats via NOS1-dependent mechanisms.
+**PMID:** [43213229](https://pubmed.ncbi.nlm.nih.gov/43213229/)
+
+**Abstract:** Sudden cardiac death (SCD) following myocardial ischaemia/reperfusion (I/R) remains a major cause of mortality in diabetic patients. Exercise confers cardioprotection partly through circulating exerkines. Betaine, an exercise mimetic that increases with physical activity, has been linked to metabolic and cardiovascular benefits.
+
+---
+### Cross-cohort evaluation of a methylation-associated immune-state program in hepatocellular carcinoma.
+**PMID:** [43212646](https://pubmed.ncbi.nlm.nih.gov/43212646/)
+
+**Abstract:** We examined whether methylation and RNA suppression scores based on a fixed gene set showed a consistent correlation in hepatocellular carcinoma (HCC) across cohorts.
+
+---
