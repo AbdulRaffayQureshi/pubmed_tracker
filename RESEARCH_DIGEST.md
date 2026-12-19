@@ -11863,3 +11863,12 @@
 **Abstract:** We examined whether methylation and RNA suppression scores based on a fixed gene set showed a consistent correlation in hepatocellular carcinoma (HCC) across cohorts.
 
 ---
+
+## PubMed Update: 2026-12-19 16:38:05
+
+### Endoplasmic reticulum stress induces the degradation of FMRP in neurons.
+**PMID:** [43212585](https://pubmed.ncbi.nlm.nih.gov/43212585/)
+
+**Abstract:** Decreased expression of fragile x messenger ribonucleoprotein 1 (FMRP) in vulnerable neurons is an early event in the pathogenesis of Alzheimer's disease (AD) and Parkinson's disease (PD), and has been linked to various disease processes. However, molecular mechanisms responsible for the loss of FMRP in neurodegenerative diseases are unknown. FMRP expression quickly adapts to external stimuli including stress induction. Consequently, we screened various stress-inducing compounds for effects on FMRP expression in mouse primary cortical neurons, and found that FMRP is rapidly degraded upon endoplasmic reticulum (ER) stress. Human cell lines of neuronal origin (H4), but not of non-neuronal origin (HEK293), replicated findings from mouse neurons. Inhibition of known FMRP degradation pathways as well as of proteasomal or lysosomal protein degradation could not rescue the ER stress-induced decrease of FMRP pointing towards involvement of proteases. However, neither prediction of protease cleavage sites in FMRP nor a transcriptome-wide approach could identify responsible enzymes. Collectively, we found that ER stress leads to FMRP degradation, but molecular mechanisms remain unknown.
+
+---
