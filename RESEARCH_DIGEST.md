@@ -11899,3 +11899,36 @@
 **Abstract:** Acetaminophen (APAP) overdose is a leading cause of acute liver failure in developed countries. While N-acetylcysteine is the only approved antidote, its efficacy is limited by strict dosing time constraints. Thus, it is critical to develop new therapies with better efficacy and a broader therapeutic time window. The traditional Tibetan medicinal plant Herpetospermum pedunculosum is widely used to alleviate liver disease. However, the active compounds from this herb and their protective mechanisms against APAP-induced liver injury (AILI) remain unclear.
 
 ---
+
+## PubMed Update: 2026-12-20 14:07:56
+
+### Mapping artificial intelligence in Alzheimer's disease drug discovery and drug repurposing: A bibliometric and science-mapping analysis, 2010-2025.
+**PMID:** [43217215](https://pubmed.ncbi.nlm.nih.gov/43217215/)
+
+**Abstract:** To map the research landscape, knowledge structure, thematic evolution, and citation patterns of artificial intelligence (AI)-assisted Alzheimer's disease (AD) drug discovery and repurposing.
+
+---
+### Artificial intelligence in pharmacogenomics: From data integration to clinical decision support.
+**PMID:** [43217124](https://pubmed.ncbi.nlm.nih.gov/43217124/)
+
+**Abstract:** Artificial intelligence (AI) has shown potential to support pharmacogenomics (PGx), advancing the broader precision-medicine research agenda. This narrative review provides a comprehensive overview of the latest progress in AI technologies applied to PGx, including traditional machine learning, deep learning, graph neural networks, and large language models. We analyze how AI integrates genomic and multi-omics data to predict drug efficacy and toxicity and to support genotype-guided clinical decision-making; work on de novo drug discovery is cited only as methodological analogy and lies outside the scope of this review. These technologies are positioned to support the transition of PGx from traditional reactive single-gene studies into a systems-based precision medicine paradigm. However, challenges remain, such as data scarcity, algorithmic bias, limited model interpretability, and difficulties in clinical integration. Future efforts should focus on developing interpretable and ethically aligned AI frameworks, rigorously validated through prospective clinical trials, to promote their safe and effective clinical adoption. The review also positions Clinical Pharmacogenetics Implementation Consortium (CPIC), Dutch Pharmacogenetics Working Group (DPWG), Pharmacogenomics Knowledgebase (PharmGKB), and Pharmacogenomics Clinical Annotation Tool (PharmCAT) as the operational infrastructure of clinical PGx and directly examines star-allele calling, phenoconversion, electronic health record (EHR) integration, and alert fatigue as barriers to implementation.
+
+---
+### Artificial intelligence in pharmacogenomics: From data integration to clinical decision support.
+**PMID:** [43217124](https://pubmed.ncbi.nlm.nih.gov/43217124/)
+
+**Abstract:** Artificial intelligence (AI) has shown potential to support pharmacogenomics (PGx), advancing the broader precision-medicine research agenda. This narrative review provides a comprehensive overview of the latest progress in AI technologies applied to PGx, including traditional machine learning, deep learning, graph neural networks, and large language models. We analyze how AI integrates genomic and multi-omics data to predict drug efficacy and toxicity and to support genotype-guided clinical decision-making; work on de novo drug discovery is cited only as methodological analogy and lies outside the scope of this review. These technologies are positioned to support the transition of PGx from traditional reactive single-gene studies into a systems-based precision medicine paradigm. However, challenges remain, such as data scarcity, algorithmic bias, limited model interpretability, and difficulties in clinical integration. Future efforts should focus on developing interpretable and ethically aligned AI frameworks, rigorously validated through prospective clinical trials, to promote their safe and effective clinical adoption. The review also positions Clinical Pharmacogenetics Implementation Consortium (CPIC), Dutch Pharmacogenetics Working Group (DPWG), Pharmacogenomics Knowledgebase (PharmGKB), and Pharmacogenomics Clinical Annotation Tool (PharmCAT) as the operational infrastructure of clinical PGx and directly examines star-allele calling, phenoconversion, electronic health record (EHR) integration, and alert fatigue as barriers to implementation.
+
+---
+### Mapping artificial intelligence in Alzheimer's disease drug discovery and drug repurposing: A bibliometric and science-mapping analysis, 2010-2025.
+**PMID:** [43217215](https://pubmed.ncbi.nlm.nih.gov/43217215/)
+
+**Abstract:** To map the research landscape, knowledge structure, thematic evolution, and citation patterns of artificial intelligence (AI)-assisted Alzheimer's disease (AD) drug discovery and repurposing.
+
+---
+### One-year AAV1-mediated PI3Kδ overexpression in adult rat cortex is stable, does not cause tumors, glial reactivity, or systemic effects.
+**PMID:** [43217455](https://pubmed.ncbi.nlm.nih.gov/43217455/)
+
+**Abstract:** The experimental use of adeno-associated virus (AAV)-mediated gene therapy has become common in efforts to develop treatments against neurodegenerative diseases or to promote CNS recovery after trauma. Mature CNS neurons are incapable of sufficiently regenerating their axons following spinal cord injury (SCI). This is largely due to developmental changes in epigenetic control suppressing axon growth transcriptomic profile, in favor of synapse function support. Recently, manipulating the PI3K/Akt/mTOR pathway through PI3Kδ overexpression in cortical neurons enhanced axonal regeneration, which was accompanied by functional recovery for up to 16 weeks. However, PI3K is widely known for its role as an oncogene, and achieving overexpression with AAVs raises valid safety concerns as it is unknown what the long-term consequences of sustained PI3Kδ expression in the brain are. In this study, AAV1-hSYN-PIK3CD was injected into the motor cortex of rats, which survived for 1 year. Comparison with uninjected control animals reveals stable PI3Kδ expression and sustained pathway activation through increased pS6. PI3Kδ-treated animals show absence of tumor formation, neural soma hypertrophy, glial cell activation, or hematological or biochemical abnormalities. Thus, long-term neuronal PI3Kδ expression appears to be well tolerated and may provide a safe and durable strategy to promote functional repair following SCI.
+
+---
