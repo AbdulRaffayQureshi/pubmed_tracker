@@ -11932,3 +11932,12 @@
 **Abstract:** The experimental use of adeno-associated virus (AAV)-mediated gene therapy has become common in efforts to develop treatments against neurodegenerative diseases or to promote CNS recovery after trauma. Mature CNS neurons are incapable of sufficiently regenerating their axons following spinal cord injury (SCI). This is largely due to developmental changes in epigenetic control suppressing axon growth transcriptomic profile, in favor of synapse function support. Recently, manipulating the PI3K/Akt/mTOR pathway through PI3Kδ overexpression in cortical neurons enhanced axonal regeneration, which was accompanied by functional recovery for up to 16 weeks. However, PI3K is widely known for its role as an oncogene, and achieving overexpression with AAVs raises valid safety concerns as it is unknown what the long-term consequences of sustained PI3Kδ expression in the brain are. In this study, AAV1-hSYN-PIK3CD was injected into the motor cortex of rats, which survived for 1 year. Comparison with uninjected control animals reveals stable PI3Kδ expression and sustained pathway activation through increased pS6. PI3Kδ-treated animals show absence of tumor formation, neural soma hypertrophy, glial cell activation, or hematological or biochemical abnormalities. Thus, long-term neuronal PI3Kδ expression appears to be well tolerated and may provide a safe and durable strategy to promote functional repair following SCI.
 
 ---
+
+## PubMed Update: 2026-12-20 19:49:57
+
+### Digital cytometry across biological use-case scenarios and downstream analyses based on controlled in vitro bulk mixtures.
+**PMID:** [43216937](https://pubmed.ncbi.nlm.nih.gov/43216937/)
+
+**Abstract:** Accurate estimation of cell composition and cell type-specific gene expression profiles from bulk transcriptomic data is central to many applications in computational genome biology. While numerous reference-based digital cytometry methods have been developed, their ability to recover biologically meaningful signals remains incompletely understood.
+
+---
