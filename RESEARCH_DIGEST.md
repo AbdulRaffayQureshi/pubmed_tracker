@@ -12088,3 +12088,36 @@
 **Abstract:** Epithelial-mesenchymal plasticity (EMP) enables cancer cells to adopt hybrid states that promote invasion and therapeutic resistance, yet the intrinsic regulators constraining spontaneous partial EMT (pEMT) remain incompletely defined.
 
 ---
+
+## PubMed Update: 2026-12-22 20:14:44
+
+### Abstract Supplement: Technology and Dementia Preconference.
+**PMID:** [43226519](https://pubmed.ncbi.nlm.nih.gov/43226519/)
+
+**Abstract:** High-throughput proteomics promises to accelerate biomarker and drug-target discovery in neurodegenerative diseases. A widely used workflow performs differential abundance analysis (DAA) on the full cohort to identify "significant" proteins, then trains and evaluates machine-learning models using those proteins to build a "panel" within the same cohort. This common practice can introduce data leakage and inflate performance estimates. We quantified the magnitude and consequences of this bias using both simulations and real-world multi-site data.
+
+---
+### Abstract Supplement: Technology and Dementia Preconference.
+**PMID:** [43226519](https://pubmed.ncbi.nlm.nih.gov/43226519/)
+
+**Abstract:** High-throughput proteomics promises to accelerate biomarker and drug-target discovery in neurodegenerative diseases. A widely used workflow performs differential abundance analysis (DAA) on the full cohort to identify "significant" proteins, then trains and evaluates machine-learning models using those proteins to build a "panel" within the same cohort. This common practice can introduce data leakage and inflate performance estimates. We quantified the magnitude and consequences of this bias using both simulations and real-world multi-site data.
+
+---
+### Abstract Supplement: Technology and Dementia Preconference.
+**PMID:** [43226519](https://pubmed.ncbi.nlm.nih.gov/43226519/)
+
+**Abstract:** High-throughput proteomics promises to accelerate biomarker and drug-target discovery in neurodegenerative diseases. A widely used workflow performs differential abundance analysis (DAA) on the full cohort to identify "significant" proteins, then trains and evaluates machine-learning models using those proteins to build a "panel" within the same cohort. This common practice can introduce data leakage and inflate performance estimates. We quantified the magnitude and consequences of this bias using both simulations and real-world multi-site data.
+
+---
+### Design and Optimization of JM#21-Derived 68Ga-Labeled Peptide Radiotracers for PET Imaging of CXCR4-Positive Tumors.
+**PMID:** [43226209](https://pubmed.ncbi.nlm.nih.gov/43226209/)
+
+**Abstract:** CXCR4 is a clinically relevant target for tumor imaging. To address the limited stability of bioactive JM#21-derived peptide antagonists, five DOTA-conjugated analogues were designed through C-terminal modification, aromatic-residue replacement, and sequence truncation. 68Ga-SMIC-1511 reduced normal-organ retention while maintaining a tumor uptake comparable to the reference tracer. 68Ga-SMIC-1514 emerged as the lead candidate, showing the highest CXCR4 affinity (IC50 = 65.2 ± 6.86 nM), favorable hydrophilicity, and excellent serum stability. Its uptake in Daudi cells was CXCR4-mediated and blocked by AMD3100. In CXCR4-positive 4T1 and Daudi models, 68Ga-SMIC-1514 enabled high-contrast PET imaging with prolonged tumor retention, whereas 68Ga-SMIC-1511 improved background distribution in Daudi tumors. 68Ga-SMIC-1514 also outperformed 68Ga-Ligand-7 in Daudi tumor uptake and retention. Docking supported its favorable CXCR4 binding mode, highlighting endogenous antagonist-derived peptides as a promising platform for CXCR4 radiotracer development.
+
+---
+### Isolated Tetrasomy 13 in Acute Myeloid Leukemia: A Case Report With Molecular Characterization.
+**PMID:** [43226258](https://pubmed.ncbi.nlm.nih.gov/43226258/)
+
+**Abstract:** Isolated tetrasomy 13 as the sole abnormality is an exceedingly rare cytogenetic finding in acute myeloid leukemia (AML) that is associated with a poor prognosis and a low rate of complete remission. While the leukemogenic mechanisms of this subtype remain poorly understood, commonalities exist with the more frequent trisomy 13 AML, including high frequencies of RUNX1, SRSF2, and ASXL1 mutations, as well as increased expression of FLT3. We report a case of a 74-year-old female with tetrasomy 13 AML, providing the first molecular characterization using next-generation sequencing (NGS) and chromosomal microarray (CMA). Molecular analysis identified loss-of-function RUNX1 and TET2 mutations, alongside missense alterations in SRSF2 and DNMT3A. Furthermore, we observed a FLT3 internal tandem duplication (FLT3-ITD) and a region of copy-neutral loss-of-heterozygosity (cnLOH) at 21q21.1q22.3. Following disease relapse, the emergence of a FLT3 tyrosine kinase domain (FLT3-TKD) mutation was identified, suggesting a potential gene-dosage effect driving clinical progression. This report highlights the complex mutational landscape and genomic instability associated with tetrasomy 13, emphasizing the importance of integrated molecular profiling in high-risk AML.
+
+---
