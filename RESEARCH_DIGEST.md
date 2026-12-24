@@ -12307,3 +12307,42 @@
 **Abstract:** ATP-binding cassette (ABC) proteins constitute a large and functionally diverse superfamily in plants, including membrane transporters involved in the movement of hormones, metabolites, and other compounds. However, the ABC protein superfamily in jujube (<i>Ziziphus jujuba</i> Mill.) remains insufficiently characterized. In this study, 140 candidate <i>ZjABC</i> gene loci were identified from the jujube genome, of which 130 were included in subsequent analyses and classified into eight subfamilies, with ABCG, ABCB, and ABCC representing the three largest groups. Structural analyses revealed conserved core ABC motifs and domains together with clear subfamily-associated variation in transmembrane architecture, motif composition, and gene structure. The <i>ZjABC</i> genes were unevenly distributed across all 12 chromosomes, and promoter analysis identified 20 functional categories of cis-acting regulatory elements, indicating substantial regulatory diversity among family members. Dispersed and tandem duplicates accounted for 80% of the analyzed members. Transcriptome analysis across five stages of fruit development yielded expression profiles for 61 <i>ZjABC</i> genes and revealed distinct temporal expression patterns. <i>ZjABCG5</i> showed pronounced expression during the early developmental stage, whereas three ABCC members, <i>ZjABCC6</i>, <i>ZjABCC20</i>, and <i>ZjABCC10</i>, exhibited relatively high expression during the later stages of fruit development. Their contrasting expression patterns were accompanied by opposite associations with saccharide and alcohol metabolites. These findings provide a systematic characterization of the ZjABC superfamily and identify candidate genes for further investigation of transport-related processes during jujube fruit development and ripening.
 
 ---
+
+## PubMed Update: 2026-12-24 23:56:55
+
+### MAAMUT: A Structure-Based Deep Learning Model to Predict Amino Acid Mutations Affecting Protein Stability.
+**PMID:** [43239851](https://pubmed.ncbi.nlm.nih.gov/43239851/)
+
+**Abstract:** Amino acid mutations can have profound implications for drug discovery, from modifying binding cavity interactions to affecting protein stability. Modern deep learning models based on thousands of protein structures offer new ways to identify amino acid positions most susceptible to affecting protein stability upon mutation. Using local microenvironments surrounding amino acid positions in protein structures, we constructed a three-dimensional convolutional neural network (3D-CNN) model of amino acid mutations (MAAMUT) to identify residues likely leading to protein destabilization upon mutation. MAAMUT was trained on enzyme structures and tested on all available structures for G protein-coupled receptors and nuclear receptors. The use of MAAMUT to detect amino acid positions likely affecting protein stability was further validated against data from two large mutational databases (FireProtDB and ThermoMutDB) and deep mutational scanning experiments on the KRAS oncogene. When benchmarked against other methods (FoldX and ThermoMPNN), MAAMUT's performance on the identification of amino acid destabilizing positions was comparable, at low computational cost.
+
+---
+### MAAMUT: A Structure-Based Deep Learning Model to Predict Amino Acid Mutations Affecting Protein Stability.
+**PMID:** [43239851](https://pubmed.ncbi.nlm.nih.gov/43239851/)
+
+**Abstract:** Amino acid mutations can have profound implications for drug discovery, from modifying binding cavity interactions to affecting protein stability. Modern deep learning models based on thousands of protein structures offer new ways to identify amino acid positions most susceptible to affecting protein stability upon mutation. Using local microenvironments surrounding amino acid positions in protein structures, we constructed a three-dimensional convolutional neural network (3D-CNN) model of amino acid mutations (MAAMUT) to identify residues likely leading to protein destabilization upon mutation. MAAMUT was trained on enzyme structures and tested on all available structures for G protein-coupled receptors and nuclear receptors. The use of MAAMUT to detect amino acid positions likely affecting protein stability was further validated against data from two large mutational databases (FireProtDB and ThermoMutDB) and deep mutational scanning experiments on the KRAS oncogene. When benchmarked against other methods (FoldX and ThermoMPNN), MAAMUT's performance on the identification of amino acid destabilizing positions was comparable, at low computational cost.
+
+---
+### MAAMUT: A Structure-Based Deep Learning Model to Predict Amino Acid Mutations Affecting Protein Stability.
+**PMID:** [43239851](https://pubmed.ncbi.nlm.nih.gov/43239851/)
+
+**Abstract:** Amino acid mutations can have profound implications for drug discovery, from modifying binding cavity interactions to affecting protein stability. Modern deep learning models based on thousands of protein structures offer new ways to identify amino acid positions most susceptible to affecting protein stability upon mutation. Using local microenvironments surrounding amino acid positions in protein structures, we constructed a three-dimensional convolutional neural network (3D-CNN) model of amino acid mutations (MAAMUT) to identify residues likely leading to protein destabilization upon mutation. MAAMUT was trained on enzyme structures and tested on all available structures for G protein-coupled receptors and nuclear receptors. The use of MAAMUT to detect amino acid positions likely affecting protein stability was further validated against data from two large mutational databases (FireProtDB and ThermoMutDB) and deep mutational scanning experiments on the KRAS oncogene. When benchmarked against other methods (FoldX and ThermoMPNN), MAAMUT's performance on the identification of amino acid destabilizing positions was comparable, at low computational cost.
+
+---
+### The therapeutic potential of Magnolol in preeclampsia based on bioinformatics, network pharmacology, and machine learning analyses.
+**PMID:** [43239639](https://pubmed.ncbi.nlm.nih.gov/43239639/)
+
+**Abstract:** To investigate the potential role and molecular mechanisms of Magnolol, a natural compound, in preeclampsia (PE).
+
+---
+### Advances in Computational Approaches for Pandemic Surveillance, Disease Characterization, and Prevention: Lessons from COVID-19.
+**PMID:** [43239878](https://pubmed.ncbi.nlm.nih.gov/43239878/)
+
+**Abstract:** The COVID-19 pandemic accelerated the integration of computational science, data analytics, and biology to enable rapid surveillance, disease characterization, and therapeutic development. This Review synthesizes advances in computational frameworks that shaped the pandemic response across real-time genomic epidemiology, AI-driven transmission modeling, and digital surveillance systems for early detection of viral spread. We highlight the importance of combining genomics, mathematical modeling, structural biology, and immunoinformatics approaches for elucidating SARS-CoV-2 evolution, host-pathogen interactions, and immune heterogeneity. Deep mutational scanning enabled high-resolution mapping of functional viral landscapes, which facilitates the progress in variant-resilient and pan-coronavirus therapeutics, the discovery of neutralizing antibodies and antiviral drugs, and the escape-resistant therapeutic design. Further, we discuss key challenges in data quality, model generalizability, and clinical translation and outline future directions toward predictive, personalized pandemic intelligence through multiscale data integration.
+
+---
+### Integrated Transcriptomic and epigenetic analysis in lung adenocarcinoma.
+**PMID:** [43239951](https://pubmed.ncbi.nlm.nih.gov/43239951/)
+
+**Abstract:** Lung adenocarcinoma (LUAD) exhibits molecular heterogeneity that influences therapeutic response and disease progression. Although tumor stage remains the primary prognostic factor, integrated multiomics characterization may reveal biologically distinct subtypes with therapeutic implications.
+
+---
