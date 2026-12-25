@@ -12379,3 +12379,36 @@
 **Abstract:** Autism spectrum disorder (ASD) is characterized by substantial genetic and clinical heterogeneity, yet convergent cellular mechanisms underlying ASD-associated neurodevelopmental abnormalities remain incompletely understood. Cell adhesion and cytoskeletal remodeling are essential for microglial phagocytosis and synaptic pruning, but their contribution to ASD-related pathology remains poorly defined. Here, integrative analysis of public transcriptomic and proteomic datasets identified dysregulation of adhesome, a network of cell adhesion proteins and cytoskeletal regulators, as a convergent molecular signature across ASD datasets. Among these candidates, FERMT3, encoding the adhesion adaptor Kindlin-3, was altered in ASD-associated microglial profiles, and reduced Kindlin-3 expression was observed in microglia in postmortem brain tissue from individuals with ASD. To investigate the functional consequences of adhesion-associated dysregulation, we analyzed Kindlin-3-deficient mice, which displayed impaired social interaction, reduced social novelty preference, and increased repetitive behaviors. Mechanistically, Kindlin-3 deficiency disrupted microglial cytoskeletal organization and membrane-cortex attachment, accompanied by impaired clearance of apoptotic neurons, reduced phagocytic activity, defective synaptic pruning, and increased synaptic density. Notably, these functional abnormalities were not observed in either β2-integrin deficiency model or in Kindlin-3 mutants unable to bind integrins, indicating that Kindlin-3-dependent microglial functions cannot be explained solely by its canonical role in integrin activation. Together, these findings identify adhesion-dependent cytoskeletal regulation as a critical mechanism supporting microglial phagocytosis and synaptic remodeling. They establish a mechanistic link between adhesome dysregulation, microglial dysfunction, and ASD-relevant phenotypes in mice, providing a framework for investigating how disrupted cell adhesion and cytoskeletal dynamics may contribute to neurodevelopmental pathology.
 
 ---
+
+## PubMed Update: 2026-12-25 13:12:58
+
+### Drug discovery in the age of interactomics: innovative molecular docking and scoring strategies.
+**PMID:** [43241269](https://pubmed.ncbi.nlm.nih.gov/43241269/)
+
+**Abstract:** Molecular docking is transitioning from classical conformational search and approximate scoring toward data-driven modeling of biomolecular recognition. This shift is reshaping drug discovery by enabling exploration of larger chemical spaces, alternative protein conformations, and complex molecular interactions.
+
+---
+### Drug discovery in the age of interactomics: innovative molecular docking and scoring strategies.
+**PMID:** [43241269](https://pubmed.ncbi.nlm.nih.gov/43241269/)
+
+**Abstract:** Molecular docking is transitioning from classical conformational search and approximate scoring toward data-driven modeling of biomolecular recognition. This shift is reshaping drug discovery by enabling exploration of larger chemical spaces, alternative protein conformations, and complex molecular interactions.
+
+---
+### Drug discovery in the age of interactomics: innovative molecular docking and scoring strategies.
+**PMID:** [43241269](https://pubmed.ncbi.nlm.nih.gov/43241269/)
+
+**Abstract:** Molecular docking is transitioning from classical conformational search and approximate scoring toward data-driven modeling of biomolecular recognition. This shift is reshaping drug discovery by enabling exploration of larger chemical spaces, alternative protein conformations, and complex molecular interactions.
+
+---
+### [<i>Qihuang Jianpi Zishen</i> Granule alleviates renal injury in mice with lupus nephritis by multi-target regulation of the TLR4/NF-κB-autophagy axis].
+**PMID:** [43241392](https://pubmed.ncbi.nlm.nih.gov/43241392/)
+
+**Abstract:** To investigate the multi-target mechanisms of <i>Qihuang Jianpi Zishen</i> Granules (QJZG) for ameliorating lupus nephritis (LN).
+
+---
+### From fusion to signature: machine learning in the molecular diagnosis of B-Cell precursor acute lymphoblastic leukemia.
+**PMID:** [43241337](https://pubmed.ncbi.nlm.nih.gov/43241337/)
+
+**Abstract:** The 2022 World Health Organization classification (WHO-HAEM5) and the International Consensus Classification (ICC) organize B-cell precursor acute lymphoblastic leukemia (BCP-ALL) around molecular lesions, and several entities are defined by a gene-expression profile rather than by a single detectable lesion.
+
+---
