@@ -12412,3 +12412,24 @@
 **Abstract:** The 2022 World Health Organization classification (WHO-HAEM5) and the International Consensus Classification (ICC) organize B-cell precursor acute lymphoblastic leukemia (BCP-ALL) around molecular lesions, and several entities are defined by a gene-expression profile rather than by a single detectable lesion.
 
 ---
+
+## PubMed Update: 2026-12-25 19:36:09
+
+### Fragment-Based Discovery and Optimization of Allosteric Inhibitors Targeting the TRPM2 NUDT9H Domain.
+**PMID:** [43241447](https://pubmed.ncbi.nlm.nih.gov/43241447/)
+
+**Abstract:** Transient receptor potential melastatin 2 (TRPM2) is an ADP-ribose-gated, Ca2+-permeable cation channel that mediates Ca2+ influx in response to oxidative stress. Here, we report the fragment-based discovery and optimization of small-molecule inhibitors targeting the NUDT9H domain of TRPM2. Saturation transfer difference NMR screening identified fragment hits, and methyl chemical shift perturbation analysis together with computational docking suggested that the hits bind adjacent to the ADP-ribose-binding pocket. Structure-guided optimization, informed by Ca2+ influx assays, yielded inhibitors with low-micromolar to submicromolar cellular activity. The lead compound, PSU-156, exhibited improved binding affinity, more potent inhibition of TRPM2-dependent Ca2+ influx, and favorable microsomal stability. NMR competition experiments, site-directed mutagenesis, and isothermal titration calorimetry supported the proposed binding site for the lead compound. Further optimization yielded analogs with improved pharmacokinetic properties and greater cellular potency. These studies support the NUDT9H domain as a tractable site for allosteric TRPM2 inhibition.
+
+---
+### Machine learning-based prediction of treatment response in autoimmune hepatitis using serum metabolomics: a stability-filtered and SHAP-driven biomarker discovery study.
+**PMID:** [43241490](https://pubmed.ncbi.nlm.nih.gov/43241490/)
+
+**Abstract:** Autoimmune hepatitis (AIH) lacks reliable pretreatment predictors of response to immunosuppressive therapy. We developed a metabolomics-based machine-learning framework combining stability-filtered feature selection with a six-model comparison.
+
+---
+### Fragment-Based Discovery and Optimization of Allosteric Inhibitors Targeting the TRPM2 NUDT9H Domain.
+**PMID:** [43241447](https://pubmed.ncbi.nlm.nih.gov/43241447/)
+
+**Abstract:** Transient receptor potential melastatin 2 (TRPM2) is an ADP-ribose-gated, Ca2+-permeable cation channel that mediates Ca2+ influx in response to oxidative stress. Here, we report the fragment-based discovery and optimization of small-molecule inhibitors targeting the NUDT9H domain of TRPM2. Saturation transfer difference NMR screening identified fragment hits, and methyl chemical shift perturbation analysis together with computational docking suggested that the hits bind adjacent to the ADP-ribose-binding pocket. Structure-guided optimization, informed by Ca2+ influx assays, yielded inhibitors with low-micromolar to submicromolar cellular activity. The lead compound, PSU-156, exhibited improved binding affinity, more potent inhibition of TRPM2-dependent Ca2+ influx, and favorable microsomal stability. NMR competition experiments, site-directed mutagenesis, and isothermal titration calorimetry supported the proposed binding site for the lead compound. Further optimization yielded analogs with improved pharmacokinetic properties and greater cellular potency. These studies support the NUDT9H domain as a tractable site for allosteric TRPM2 inhibition.
+
+---
