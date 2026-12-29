@@ -12646,3 +12646,30 @@
 **Abstract:** Brassinosteroids (BRs) are plant steroid hormones that regulate plant development and growth. Under the BR signaling, the master transcription factor BIL1/BZR1 orchestrates both transcriptional activation and repression, but the molecular mechanism by which BIL1/BZR1 regulates gene expression in opposite directions remains largely unresolved. We recently identified BIL7 as a BR signaling factor that interacts with BIL1/BZR1; however, the molecular function of BIL7 in regulating BIL1/BZR1 transcriptional activity has not been elucidated. Here, we show that BIL7 translocates from the plasma membrane to the nucleus, where it functions as a coactivator of BIL1/BZR1, and promotes plant growth. Higher-order mutants lacking <i>BIL7</i> family genes exhibit short hypocotyls and severe dwarfism in mature plants. These dwarf phenotypes were only partially rescued by the <i>bil1</i>/<i>bzr1-1D</i> mutation, suggesting that the <i>BIL7</i> family contributes to BIL1/BZR1 function and BR signaling. Transcriptome analyses revealed that BIL7 preferentially promotes the expression of BIL1/BZR1-activated genes rather than repressed genes, based on high overlap of BIL1/BZR1 targets. Although BIL7 does not possess any known functional domains, BIL7 and its two 40-amino acid domains fused to the BIL1/BZR1-DNA binding domain show enhanced transcriptional activity. Genome wide chromatin immunoprecipitation analysis revealed that, unlike previously reported BIL1/BZR1 cofactors, BIL7 preferentially bound to promoters of BIL1/BZR1-activated genes with BIL1/BZR1, but not repressed targets. Together, these findings establish BIL7, a previously predicted but uncharacterized factor, as a coactivator of BIL1/BZR1 in BR signaling, and suggest that BIL7-enhanced biomass production may facilitate future molecular breeding.
 
 ---
+
+## PubMed Update: 2026-12-29 17:45:31
+
+### Exploring Imaging-Assessed Tumor Aggressiveness in Hepatocellular Carcinoma Patients Treated with Transarterial Chemoembolization.
+**PMID:** [43252110](https://pubmed.ncbi.nlm.nih.gov/43252110/)
+
+**Abstract:** To explore whether baseline imaging characteristics of Hepatocellular Carcinoma (HCC) are associated with lipiodol accumulation, treatment response, and safety after conventional Transarterial Chemoembolization (cTACE) and to assess the reproducibility of these imaging parameters. This exploratory sub-study did not predict survival outcomes.
+
+---
+### Timosaponin A-III Induces Apoptosis in Osteosarcoma in Association With Upregulation of NCF4 and Suppression of the TLR-PI3K-NF-κB Signaling Axis.
+**PMID:** [43252699](https://pubmed.ncbi.nlm.nih.gov/43252699/)
+
+**Abstract:** Osteosarcoma (OS) is a highly aggressive bone tumor and a leading cause of morbidity and mortality among adolescents. Timosaponin A-III (Tim A-III) exhibits a broad spectrum of antitumor activity against various types of cancer. Although preliminary studies have reported that Tim A-III can inhibit OS cell growth, the molecular targets and underlying mechanisms involved remain unclear.
+
+---
+### Computational Design of a Multi-Epitope Vaccine Against <i>Corynebacterium diphtheriae</i>.
+**PMID:** [43252676](https://pubmed.ncbi.nlm.nih.gov/43252676/)
+
+**Abstract:** The recent advances in <i>in silico</i> methodologies have brought about a paradigm shift in vaccine development, offering novel solutions against infectious diseases such as diphtheria, caused by <i>Corynebacterium diphtheriae</i>. Despite the availability of toxoid-based vaccines (DTaP/Tdap), the persistence of diphtheria outbreaks, particularly in regions with suboptimal vaccination coverage such as Nigeria, and the emergence of antibiotic-resistant strains necessitate the development of more efficacious and broadly protective preventive measures.
+
+---
+### A mass-transfer-constrained thermodynamic model reveals how fluid flow reshapes interspecies electron transfer during syntrophic propionate oxidation.
+**PMID:** [43252144](https://pubmed.ncbi.nlm.nih.gov/43252144/)
+
+**Abstract:** Syntrophic propionate oxidation in methanogenic environments depends on interspecies electron transfer via hydrogen and formate, yet the physical factors governing the relative use of these electron carriers remain poorly understood. Here, we investigated how fluid flow reshapes electron-transfer energetics and pathway expression in the obligately syntrophic propionate oxidizer <i>Pelotomaculum schinkii</i> grown in coculture with <i>Methanospirillum hungatei</i>. We combined coculture physiology, transcriptomics, and a mass-transfer-constrained thermodynamic model to estimate H₂ and formate concentrations near the <i>P. schinkii</i> cell surface and calculate the Gibbs free-energy changes associated with H₂- and formate-mediated propionate oxidation under different mixing conditions. Under the unmixed condition, formate-mediated propionate oxidation was thermodynamically more favourable than the H₂-mediated pathway, consistent with elevated expression of genes involved in formate production. Mixing altered both process energetics and gene expression. H₂-mediated propionate oxidation was more sensitive to mixing than the formate-mediated pathway. The expression of major hydrogenases and formate dehydrogenases closely tracked these pathway-specific energetic shifts. The relative use of formate- and H₂-mediated electron transfer by syntrophs also varied in anaerobic digesters. Together, these findings provide new insights into syntrophic propionate degradation and its thermodynamic constraints.
+
+---
