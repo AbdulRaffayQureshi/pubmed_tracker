@@ -12913,3 +12913,36 @@
 **Abstract:** PANoptosis integrates pyroptosis, apoptosis, and necroptosis and may capture prognostically relevant transcriptomic heterogeneity in hepatocellular carcinoma (HCC). We constructed a PANoptosis-related prognostic signature and characterized molecular subtypes of HCC.
 
 ---
+
+## PubMed Update: 2027-01-01 17:57:59
+
+### Correction: An efficient computational chemistry approach to generating negative data for drug discovery pipeline validation.
+**PMID:** [43264500](https://pubmed.ncbi.nlm.nih.gov/43264500/)
+
+**Abstract:** [This corrects the article DOI: 10.3389/fbinf.2026.1756279.].
+
+---
+### Spider venom: Reprogramming nature's peptide arsenal for future therapeutics.
+**PMID:** [43265191](https://pubmed.ncbi.nlm.nih.gov/43265191/)
+
+**Abstract:** Spider venom peptides are chemically diverse scaffolds with high potency, selectivity and structural stability, but native toxins often require optimization for therapeutic use. This review examines strategies for reprogramming spider venom peptides to improve selectivity, stability, safety and delivery.
+
+---
+### Phosphoinositide 3-kinase-based dual-target inhibitors for cancer therapy: rational design, structure-activity relationships and biological evaluation.
+**PMID:** [43265217](https://pubmed.ncbi.nlm.nih.gov/43265217/)
+
+**Abstract:** The phosphoinositide 3-kinase (PI3K)/AKT/mTOR pathway is dysregulated in 30-50 % of human cancers. PI3K inhibition is clinically validated, yet of the seven PI3K pathway inhibitors approved by the US Food and Drug Administration, four have had indications withdrawn and two are no longer marketed, principally because narrow therapeutic windows and overall-survival detriments offset progression-free survival gains. Pathway reactivation and adaptive resistance further limit single-agent activity, motivating single-molecule dual-target inhibitors.
+
+---
+### Native globin-like polypeptides (14.4 kDa and 17.1 kDa) of <i>Fasciola gigantica</i>: biochemical and immunological investigations, with preliminary diagnostic evaluation and <i>in silico</i> target assessment.
+**PMID:** [43264388](https://pubmed.ncbi.nlm.nih.gov/43264388/)
+
+**Abstract:** Tropical <i>fasciolosis</i> caused by <i>Fasciola gigantica</i> is responsible for significant economic losses due to its severe impact on livestock and human health. The absence of a reliable early diagnostic marker necessitates identifying novel immunoreactive antigens for these species, particularly for <i>F. gigantica</i> in the tropics. Ubiquitously distributed globin-like proteins play a significant role in cellular protection and gaseous homeostasis, yet their diagnostic and therapeutic potential has not been explored.
+
+---
+### Co-expression patterns in single-cell transcriptomes reveal transcriptional shifts.
+**PMID:** [43265112](https://pubmed.ncbi.nlm.nih.gov/43265112/)
+
+**Abstract:** Profiling thousands of single-cell transcriptomes is routine, yet cell prioritization based on response to biological perturbations is challenging and confounded by clustering, normalization, and dimensionality reduction strategies. We developed a scoring approach independent of these obstacles that unbiasedly identifies distinct transcriptomes within a set based on gene co-expression patterns (GCP), allowing cell prioritization and feature selection for downstream analysis. Our method applied to <i>Dictyostelium discoideum</i> reveals a metabolic shift that marks the transition between the amoeboid and aggregated states of this model organism.
+
+---
